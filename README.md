@@ -50,7 +50,8 @@ My goal is to develop into an Investment Banking Analyst through practical finan
 
 ### 1. Hero MotoCorp – DCF Valuation
 
-- [View / Download Excel DCF Model](./Hero_MotoCorp_DCF_Model.xlsx)
+- [View / Download Excel DCF Model](./Hero_MotoCorp_DCF_)
+- )
 
 ### 2. Salesforce – Braze M&A Analysis
 
