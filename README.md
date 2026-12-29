@@ -14,7 +14,8 @@ My goal is to develop into an Investment Banking Analyst through practical finan
 
 ## Financial Modelling Portfolio
 
-### 1. Hero MotoCorp – DCF Valuation
+### 1. Hero MotoCorp – DCF Valuation (Hero_MotoCorp_DCF_ )
+
 - Discounted Cash Flow Analysis
 - WACC Calculation
 - Terminal Value
