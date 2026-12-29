@@ -44,3 +44,20 @@ My goal is to develop into an Investment Banking Analyst through practical finan
 ## Contact
 
 - LinkedIn: https://linkedin.com/in/vijayalakshmib2001
+
+- 
+## Financial Modelling Portfolio
+
+### 1. Hero MotoCorp – DCF Valuation
+
+- [View / Download Excel DCF Model](./Hero_MotoCorp_DCF_Model.xlsx)
+
+### 2. Salesforce – Braze M&A Analysis
+
+- [View / Download Excel M&A Model](./Salesforce_Braze_Merger_Model.xlsx)
+
+### 3. Tenneco – LBO Analysis
+
+- [View / Download Excel LBO Model](./Tenneco_LBO.xlsx)
+
+
