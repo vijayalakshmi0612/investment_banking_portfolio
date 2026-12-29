@@ -45,7 +45,7 @@ My goal is to develop into an Investment Banking Analyst through practical finan
 
 - LinkedIn: https://linkedin.com/in/vijayalakshmib2001
 
-- 
+- E-Mai: bv06122001@gmail.com
 ## Financial Modelling Portfolio
 
 ### 1. Hero MotoCorp – DCF Valuation
